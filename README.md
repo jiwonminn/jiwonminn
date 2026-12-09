@@ -3,7 +3,7 @@
 Software Engineering student (Security specialization) at York University, graduating December 2027. I build across three areas: full-stack software, applied AI/ML, and cybersecurity.
 
 - Seeking **Summer/Fall 2027 internships** in software engineering, AI/ML, or security
-- Toronto, Canada · [LinkedIn](https://www.linkedin.com/in/jiwonminn)
+- Toronto, Canada · [Portfolio](https://jiwonminn.github.io) · [LinkedIn](https://www.linkedin.com/in/jiwonminn)
 
 ## Featured Projects
 
@@ -54,5 +54,6 @@ Battery management system for a 4S lithium-ion pack, built by a six-person team.
 - **1st Place**, York Engineering Competition 2026 – Programming; qualified for the Ontario Engineering Competition (OEC)
 - **Undergraduate Finalist**, USAII Global AI Hackathon 2026
 - **Outreach Executive**, WiSE York University (2026–2027)
-- **AWS She Builds** program Mentee (2026)
+- **AWS She Builds** mentorship program, completed (Sep–Nov 2026)
+- **Volunteer**, Hack the 6ix 2026
 - **4th Place** of 16 teams, York Engineering Competition - Consulting (2023)
